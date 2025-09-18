@@ -1,0 +1,13 @@
+#include <stdio.h>
+
+int main() {
+     double radius,area;
+     const float PI = 3.1416;
+     printf("enter the radius value:");
+     scanf("%lf",&radius);
+     area = PI * radius * radius;
+     printf("%.2f\n", area);
+     
+     
+    return 0;
+}

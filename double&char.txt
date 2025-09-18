@@ -1,0 +1,17 @@
+#include <stdio.h>
+
+int main (){
+     double a;
+     char b;
+     
+     printf ("enter value a:");
+     scanf ("%lf",&a);
+     
+     printf("enter value b:");
+     scanf ("\n%c",&b);
+     
+     printf("a:%lf",a);
+     printf("\nb:%c",b);
+     
+     return 0;
+}

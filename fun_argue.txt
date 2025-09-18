@@ -1,0 +1,11 @@
+#include <stdio.h>
+void calculateSquare(int number){
+   int square = number * number;
+   printf("sqaure of %d is %d\n ",number,square);
+   
+}
+int main() {
+    
+     calculateSquare(3);
+    return 0;
+}
